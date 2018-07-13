@@ -1,4 +1,5 @@
-**
+```
+     /**
      * 获取当前请求URL的pathinfo信息（含URL后缀）
      * @access public
      * @return string
@@ -61,3 +62,4 @@
 
         return $this->path;
     }
+```
